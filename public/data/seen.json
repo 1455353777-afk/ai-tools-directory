@@ -868,5 +868,35 @@
     "category": "其他",
     "name": "Dating App CEO Says Claude Sabotaged Code",
     "tagline": "（未配置 LLM key，待补充介绍）"
+  },
+  "https://github.com/RiccardoSottini/AffrescoUI": {
+    "slug": "why-stop-at-emacs-native-apps-you-or-an-ai-reprogram-in-cloj",
+    "category": "其他",
+    "name": "Why stop at Emacs? Native apps you or an AI reprogram in Clojure while they run",
+    "tagline": "（未配置 LLM key，待补充介绍）"
+  },
+  "https://fleetlayer.ai/": {
+    "slug": "show-hn-fleetlayer-framework-for-running-many-ai-agents-on-m",
+    "category": "其他",
+    "name": "Show HN: Fleetlayer – Framework for running many AI agents on multiple machines",
+    "tagline": "（未配置 LLM key，待补充介绍）"
+  },
+  "https://news.ycombinator.com/item?id=50671974": {
+    "slug": "ask-hn-isn-t-it-time-we-promote-conversation-rather-than-d-w",
+    "category": "其他",
+    "name": "Ask HN: Isn't it time we promote conversation rather than d*wnr*nking it?",
+    "tagline": "（未配置 LLM key，待补充介绍）"
+  },
+  "https://apnews.com/article/google-artificial-intelligence-schools-search-engine-lausd-762a613b11bd316384430112cc223ed1": {
+    "slug": "la-schools-block-google-s-ai-features-consider-dropping-tech",
+    "category": "其他",
+    "name": "LA schools block Google's AI features, consider dropping tech giant's products",
+    "tagline": "（未配置 LLM key，待补充介绍）"
+  },
+  "https://securityaffairs.com/204004/hacking/switzerland-confirms-first-ai-agent-cyberattacks-on-local-organisations.html": {
+    "slug": "switzerland-confirms-first-ai-agent-cyberattacks-on-local-or",
+    "category": "其他",
+    "name": "Switzerland Confirms First AI-Agent Cyberattacks on Local Organisations",
+    "tagline": "（未配置 LLM key，待补充介绍）"
   }
 }
