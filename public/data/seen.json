@@ -898,5 +898,35 @@
     "category": "其他",
     "name": "Switzerland Confirms First AI-Agent Cyberattacks on Local Organisations",
     "tagline": "（未配置 LLM key，待补充介绍）"
+  },
+  "https://pequalnp.com/pnp": {
+    "slug": "crowdsourcing-ai-agents-to-solve-p-equals-np",
+    "category": "其他",
+    "name": "Crowdsourcing AI Agents to Solve P Equals NP",
+    "tagline": "（未配置 LLM key，待补充介绍）"
+  },
+  "https://news.ycombinator.com/item?id=50685061": {
+    "slug": "tell-hn-don-t-use-ai-to-write-your-comments-or-they-ll-get-a",
+    "category": "其他",
+    "name": "Tell HN: Don't use AI to write your comments or they'll get automatically killed",
+    "tagline": "（未配置 LLM key，待补充介绍）"
+  },
+  "https://www.cs.virginia.edu/~evans/cs655/readings/smalltalk.html": {
+    "slug": "learning-smalltalk-with-ai-after-reading-a-1981-paper",
+    "category": "其他",
+    "name": "Learning Smalltalk with AI after reading a 1981 paper",
+    "tagline": "（未配置 LLM key，待补充介绍）"
+  },
+  "https://wideband.dev/app?promo=HACKERNEWS": {
+    "slug": "show-hn-flat-fee-inference-limited-by-speed-not-tokens",
+    "category": "其他",
+    "name": "Show HN: Flat fee inference limited by speed, not tokens",
+    "tagline": "（未配置 LLM key，待补充介绍）"
+  },
+  "https://ntlddata.com/applications/applicant/vercel-inc": {
+    "slug": "vercel-applies-for-vercel-tld-in-icann-2026-the-namespace-fo",
+    "category": "其他",
+    "name": "Vercel applies for .vercel TLD in ICANN 2026 – the namespace for AI slop begins",
+    "tagline": "（未配置 LLM key，待补充介绍）"
   }
 }
