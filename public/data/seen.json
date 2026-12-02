@@ -958,5 +958,35 @@
     "category": "其他",
     "name": "Show HN: AI-filtered Hacker News feed for the anxious-minded",
     "tagline": "（未配置 LLM key，待补充介绍）"
+  },
+  "https://artspark.ai/knit": {
+    "slug": "show-hn-type-anything-knit-a-real-sweater",
+    "category": "其他",
+    "name": "Show HN: Type anything, knit a real sweater",
+    "tagline": "（未配置 LLM key，待补充介绍）"
+  },
+  "https://pumpup.com": {
+    "slug": "show-hn-pump-up-build-agentic-workflows-to-grow-your-startup",
+    "category": "其他",
+    "name": "Show HN: Pump Up – Build agentic workflows to grow your startup",
+    "tagline": "（未配置 LLM key，待补充介绍）"
+  },
+  "https://www.indiatoday.in/technology/news/story/creator-of-popular-ai-uncensoring-tool-heretic-found-dead-in-bhopal-home-a-day-after-chilling-github-goodbye-3051013-2026-12-01": {
+    "slug": "creator-of-heretic-found-dead-a-day-after-github-goodbye",
+    "category": "其他",
+    "name": "Creator of Heretic found dead, a day after GitHub goodbye",
+    "tagline": "（未配置 LLM key，待补充介绍）"
+  },
+  "https://www.nytimes.com/2026/12/01/business/nvidia-china-ai-chips.html": {
+    "slug": "restricted-nvidia-chips-found-at-firms-in-china-linked-to-al",
+    "category": "其他",
+    "name": "Restricted Nvidia Chips Found at Firms in China Linked to Alice Huang",
+    "tagline": "（未配置 LLM key，待补充介绍）"
+  },
+  "https://regentis.ai/": {
+    "slug": "show-hn-regentis-a-self-learning-process-mining-model",
+    "category": "其他",
+    "name": "Show HN: Regentis – A self-learning process mining model",
+    "tagline": "（未配置 LLM key，待补充介绍）"
   }
 }
