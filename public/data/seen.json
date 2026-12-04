@@ -988,5 +988,35 @@
     "category": "其他",
     "name": "Show HN: Regentis – A self-learning process mining model",
     "tagline": "（未配置 LLM key，待补充介绍）"
+  },
+  "https://news.ycombinator.com/item?id=50749677": {
+    "slug": "ask-hn-what-would-happen-if-ai-companys-monetize-their-math-",
+    "category": "其他",
+    "name": "Ask HN: What would happen if AI companys monetize their math research?",
+    "tagline": "（未配置 LLM key，待补充介绍）"
+  },
+  "https://blog.google/innovation-and-ai/models-and-research/google-labs/try-pillowfort/": {
+    "slug": "try-pillowfort-an-experimental-game-creation-tool-built-with",
+    "category": "其他",
+    "name": "Try Pillowfort, an experimental game creation tool built with game creators",
+    "tagline": "（未配置 LLM key，待补充介绍）"
+  },
+  "https://gauss.motor.dev/motor/interlock": {
+    "slug": "show-hn-interlock-an-open-shell-command-safety-classifier",
+    "category": "其他",
+    "name": "Show HN: Interlock, an open shell command safety classifier",
+    "tagline": "（未配置 LLM key，待补充介绍）"
+  },
+  "https://news.ycombinator.com/item?id=50750281": {
+    "slug": "ask-hn-why-aren-t-you-vibecoding",
+    "category": "其他",
+    "name": "Ask HN: Why Aren't You Vibecoding?",
+    "tagline": "（未配置 LLM key，待补充介绍）"
+  },
+  "https://news.ycombinator.com/item?id=50752017": {
+    "slug": "ask-hn-what-are-you-using-for-an-ide-these-days",
+    "category": "其他",
+    "name": "Ask HN: What are you using for an IDE these days?",
+    "tagline": "（未配置 LLM key，待补充介绍）"
   }
 }
