@@ -1018,5 +1018,35 @@
     "category": "其他",
     "name": "Ask HN: What are you using for an IDE these days?",
     "tagline": "（未配置 LLM key，待补充介绍）"
+  },
+  "https://offlaneai.com/": {
+    "slug": "show-hn-ai-tools-that-run-in-browser-via-webgpu-with-no-uplo",
+    "category": "其他",
+    "name": "Show HN: AI tools that run in browser via WebGPU with no uploads",
+    "tagline": "（未配置 LLM key，待补充介绍）"
+  },
+  "https://github.com/erkamyaman/rust-anything": {
+    "slug": "port-your-codebase-to-rust-with-ai-coding-agents",
+    "category": "其他",
+    "name": "Port your codebase to Rust with AI coding agents",
+    "tagline": "（未配置 LLM key，待补充介绍）"
+  },
+  "https://news.ycombinator.com/item?id=50763837": {
+    "slug": "ask-hn-will-we-need-gyms-for-our-brains-in-the-age-of-ai",
+    "category": "其他",
+    "name": "Ask HN: Will we need gyms for our brains in the age of AI?",
+    "tagline": "（未配置 LLM key，待补充介绍）"
+  },
+  "https://www.nytimes.com/2026/12/04/us/politics/ai-china-computer-security.html": {
+    "slug": "aided-by-a-i-china-is-said-to-have-hacked-several-u-s-agenci",
+    "category": "其他",
+    "name": "Aided by A.I., China Is Said to Have Hacked Several U.S. Agencies",
+    "tagline": "（未配置 LLM key，待补充介绍）"
+  },
+  "https://fortune.com/2026/12/04/toothpaste-rally-consumer-staples-ai-selloff-buffett-indicator/": {
+    "slug": "wall-st-has-new-name-for-dotcom-bubble-bursting-playbook-the",
+    "category": "其他",
+    "name": "Wall St has new name for dotcom-bubble-bursting playbook: 'The toothpaste rally'",
+    "tagline": "（未配置 LLM key，待补充介绍）"
   }
 }
