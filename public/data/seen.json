@@ -1048,5 +1048,35 @@
     "category": "其他",
     "name": "Wall St has new name for dotcom-bubble-bursting playbook: 'The toothpaste rally'",
     "tagline": "（未配置 LLM key，待补充介绍）"
+  },
+  "https://mistral.ai/products/vibe/": {
+    "slug": "mistral-vibe-the-coding-agent-for-chonky-codebases",
+    "category": "其他",
+    "name": "Mistral Vibe: The coding agent for chonky codebases",
+    "tagline": "（未配置 LLM key，待补充介绍）"
+  },
+  "https://www.roboticscenter.ai/research/papers/i-know-better-than-you-evaluating-silent-instruction-overrides-across-15-frontier-and-open-2612": {
+    "slug": "i-know-better-than-you-evaluating-silent-instruction-overrid",
+    "category": "其他",
+    "name": "“I know better than you”: Evaluating silent instruction overrides",
+    "tagline": "（未配置 LLM key，待补充介绍）"
+  },
+  "https://ibexlang.org/polars.html": {
+    "slug": "show-hn-ibex-a-c-engine-for-polars-and-standalone-dsl",
+    "category": "其他",
+    "name": "Show HN: Ibex a C++ engine for Polars and standalone DSL",
+    "tagline": "（未配置 LLM key，待补充介绍）"
+  },
+  "https://github.com/google-deepmind/formal-papers": {
+    "slug": "collection-of-ai-checked-math-and-cs-formalizations-in-lean-",
+    "category": "其他",
+    "name": "Collection of AI-checked math and CS formalizations in Lean 4",
+    "tagline": "（未配置 LLM key，待补充介绍）"
+  },
+  "https://gitvolt.com/": {
+    "slug": "show-hn-gitvolt-2-0-rewritten-using-gpui-for-massive-perform",
+    "category": "其他",
+    "name": "Show HN: GitVolt 2.0, rewritten using GPUI for massive performance improvements",
+    "tagline": "（未配置 LLM key，待补充介绍）"
   }
 }
