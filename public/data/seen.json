@@ -1078,5 +1078,35 @@
     "category": "其他",
     "name": "Show HN: GitVolt 2.0, rewritten using GPUI for massive performance improvements",
     "tagline": "（未配置 LLM key，待补充介绍）"
+  },
+  "https://studybolt.ai/": {
+    "slug": "studybolt-every-ai-study-tool-combined-into-one-platform",
+    "category": "其他",
+    "name": "StudyBolt – Every AI study tool combined into one platform",
+    "tagline": "（未配置 LLM key，待补充介绍）"
+  },
+  "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/": {
+    "slug": "mid-conversation-system-instructions-in-the-gemini-api",
+    "category": "其他",
+    "name": "Mid-conversation system instructions in the Gemini API",
+    "tagline": "（未配置 LLM key，待补充介绍）"
+  },
+  "https://ai-frontiers.org/articles/effective-altruism-is-too-tied-to-the-ai-industry-to-stop-it": {
+    "slug": "effective-altruism-is-too-tied-to-the-ai-industry-to-stop-it",
+    "category": "其他",
+    "name": "Effective Altruism Is Too Tied to the AI Industry to Stop It",
+    "tagline": "（未配置 LLM key，待补充介绍）"
+  },
+  "https://limascloud.com/2026/12/06/mergecrew-claudedvan-round-two-part-1/": {
+    "slug": "prompt-caching-made-my-ai-agents-3x-cheaper-then-the-tests-s",
+    "category": "其他",
+    "name": "Prompt caching made my AI agents 3x cheaper, then the tests started biting",
+    "tagline": "（未配置 LLM key，待补充介绍）"
+  },
+  "https://broodagent.com/": {
+    "slug": "show-hn-brood-agent-a-code-mode-rlm-harness-built-on-elixir",
+    "category": "其他",
+    "name": "Show HN: Brood Agent – A code-mode RLM harness built on Elixir",
+    "tagline": "（未配置 LLM key，待补充介绍）"
   }
 }
