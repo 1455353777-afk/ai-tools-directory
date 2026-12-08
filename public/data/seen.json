@@ -1108,5 +1108,35 @@
     "category": "其他",
     "name": "Show HN: Brood Agent – A code-mode RLM harness built on Elixir",
     "tagline": "（未配置 LLM key，待补充介绍）"
+  },
+  "https://news.ycombinator.com/item?id=50797973": {
+    "slug": "ask-hn-is-learning-a-waste-of-time",
+    "category": "其他",
+    "name": "Ask HN: Is learning a waste of time?",
+    "tagline": "（未配置 LLM key，待补充介绍）"
+  },
+  "https://news.ycombinator.com/item?id=50805617": {
+    "slug": "ten-years-ago-i-asked-hn-for-help",
+    "category": "其他",
+    "name": "Ten years ago I asked HN for help",
+    "tagline": "（未配置 LLM key，待补充介绍）"
+  },
+  "https://davidbessis.substack.com/p/beyond-the-theorem-economy": {
+    "slug": "beyond-the-theorem-economy",
+    "category": "其他",
+    "name": "Beyond the Theorem Economy",
+    "tagline": "（未配置 LLM key，待补充介绍）"
+  },
+  "https://ai-circular-economy.com/": {
+    "slug": "ai-circular-financing-mapped-is-there-an-ai-bubble",
+    "category": "其他",
+    "name": "AI circular financing, mapped: is there an AI bubble?",
+    "tagline": "（未配置 LLM key，待补充介绍）"
+  },
+  "https://explainx.ai/blog/levent-alpoge-abc-conjecture-vojta-claude-lean-statements-only-claimed-vs-verified-december-2026": {
+    "slug": "alpöge-claims-claude-helped-prove-the-abc-conjecture-claimed",
+    "category": "其他",
+    "name": "Alpöge Claims Claude Helped Prove the Abc Conjecture: Claimed vs. Verified",
+    "tagline": "（未配置 LLM key，待补充介绍）"
   }
 }
