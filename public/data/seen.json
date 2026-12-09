@@ -1138,5 +1138,35 @@
     "category": "其他",
     "name": "Alpöge Claims Claude Helped Prove the Abc Conjecture: Claimed vs. Verified",
     "tagline": "（未配置 LLM key，待补充介绍）"
+  },
+  "https://news.ycombinator.com/item?id=50808749": {
+    "slug": "ask-hn-i-m-burned-out",
+    "category": "其他",
+    "name": "Ask HN: I'm burned out",
+    "tagline": "（未配置 LLM key，待补充介绍）"
+  },
+  "https://www.nytimes.com/2026/12/07/us/politics/nsa-encryption-ai.html?unlocked_article_code=1.WFE.sg8U.T6zQNXsoLHwJ": {
+    "slug": "a-i-may-threaten-vital-tool-for-digital-security-nsa-fears",
+    "category": "其他",
+    "name": "A.I. may threaten vital tool for digital security, NSA fears",
+    "tagline": "（未配置 LLM key，待补充介绍）"
+  },
+  "https://news.ycombinator.com/item?id=50779728": {
+    "slug": "show-hn-agora-the-project-explorer-2-5d-3d-civ-style",
+    "category": "其他",
+    "name": "Show HN: Agora – The Project Explorer (2.5D/3D Civ style)",
+    "tagline": "（未配置 LLM key，待补充介绍）"
+  },
+  "https://news.ycombinator.com/item?id=50814983": {
+    "slug": "ask-hn-have-you-given-up-on-privacy-to-use-ai",
+    "category": "其他",
+    "name": "Ask HN: Have you given up on privacy to use AI?",
+    "tagline": "（未配置 LLM key，待补充介绍）"
+  },
+  "https://news.ycombinator.com/item?id=50813120": {
+    "slug": "ask-hn-i-m-concerned-about-the-asymmetry",
+    "category": "其他",
+    "name": "Ask HN: I'm concerned about the asymmetry",
+    "tagline": "（未配置 LLM key，待补充介绍）"
   }
 }
