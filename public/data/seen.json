@@ -1168,5 +1168,35 @@
     "category": "其他",
     "name": "Ask HN: I'm concerned about the asymmetry",
     "tagline": "（未配置 LLM key，待补充介绍）"
+  },
+  "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/": {
+    "slug": "google-ai-ultra-plan-in-eligible-coding-agents",
+    "category": "其他",
+    "name": "Google AI Ultra plan in eligible coding agents",
+    "tagline": "（未配置 LLM key，待补充介绍）"
+  },
+  "https://commonplace-technologies.github.io/kernel/testbed/": {
+    "slug": "show-hn-a-modeling-kernel-for-architecture-based-on-paper-su",
+    "category": "其他",
+    "name": "Show HN: A modeling kernel for architecture based on paper surfaces, built solo",
+    "tagline": "（未配置 LLM key，待补充介绍）"
+  },
+  "https://taoofmac.com/space/blog/2026/12/10/0904": {
+    "slug": "europe-s-ai-opportunity-is-the-plumbing",
+    "category": "其他",
+    "name": "Europe's AI Opportunity Is the Plumbing",
+    "tagline": "（未配置 LLM key，待补充介绍）"
+  },
+  "https://quantized.uk/tools/vram-calc/": {
+    "slug": "show-hn-quantized-uk-llm-vram-calculator-calibrated-on-real-",
+    "category": "其他",
+    "name": "Show HN: Quantized.uk – LLM VRAM calculator calibrated on real runs",
+    "tagline": "（未配置 LLM key，待补充介绍）"
+  },
+  "https://techgenerous.com": {
+    "slug": "show-hn-techgenerous-a-directory-of-68-genuinely-free-ai-too",
+    "category": "其他",
+    "name": "Show HN: TechGenerous – A directory of 68 genuinely free AI tool alternatives",
+    "tagline": "（未配置 LLM key，待补充介绍）"
   }
 }
