@@ -1198,5 +1198,35 @@
     "category": "其他",
     "name": "Show HN: TechGenerous – A directory of 68 genuinely free AI tool alternatives",
     "tagline": "（未配置 LLM key，待补充介绍）"
+  },
+  "https://institute.anthropic.com/your-thoughts-on-ai/": {
+    "slug": "what-490k-people-told-anthropic-they-want-from-ai",
+    "category": "其他",
+    "name": "What 490k people told Anthropic they want from AI",
+    "tagline": "（未配置 LLM key，待补充介绍）"
+  },
+  "https://news.ycombinator.com/item?id=50840628": {
+    "slug": "show-hn-cekura-benchmarking-emotional-intelligence-in-voice-",
+    "category": "其他",
+    "name": "Show HN: Cekura – Benchmarking emotional intelligence in voice AI",
+    "tagline": "（未配置 LLM key，待补充介绍）"
+  },
+  "https://www.anthropic.com/research/working-papers/2026-04": {
+    "slug": "recursive-self-improvement-and-the-pace-of-ai-progress",
+    "category": "其他",
+    "name": "Recursive self-improvement and the pace of AI progress",
+    "tagline": "（未配置 LLM key，待补充介绍）"
+  },
+  "https://merrai.co/": {
+    "slug": "show-hn-merrai-a-general-interface-for-ai-with-interoperable",
+    "category": "其他",
+    "name": "Show HN: Merrai – A General Interface for AI with Interoperable Context",
+    "tagline": "（未配置 LLM key，待补充介绍）"
+  },
+  "https://news.ycombinator.com/item?id=50848785": {
+    "slug": "ask-hn-feeling-impostor-syndrome-as-an-agent-era-software-en",
+    "category": "其他",
+    "name": "Ask HN: Feeling impostor syndrome as an agent-era software engineer?",
+    "tagline": "（未配置 LLM key，待补充介绍）"
   }
 }
