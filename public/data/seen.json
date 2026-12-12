@@ -1228,5 +1228,35 @@
     "category": "其他",
     "name": "Ask HN: Feeling impostor syndrome as an agent-era software engineer?",
     "tagline": "（未配置 LLM key，待补充介绍）"
+  },
+  "https://news.ycombinator.com/item?id=50854831": {
+    "slug": "ask-hn-technical-books-for-learning-ai",
+    "category": "其他",
+    "name": "Ask HN: Technical books for learning AI?",
+    "tagline": "（未配置 LLM key，待补充介绍）"
+  },
+  "https://news.ycombinator.com/item?id=50855370": {
+    "slug": "tell-hn-stripe-closed-our-account-keeping-226k-we-added-to-g",
+    "category": "其他",
+    "name": "Tell HN: Stripe closed our account, keeping $226k we added to Global Payouts",
+    "tagline": "（未配置 LLM key，待补充介绍）"
+  },
+  "https://news.ycombinator.com/item?id=50864361": {
+    "slug": "one-shot-fifteen-minute-game-creation-as-an-ai-benchmark",
+    "category": "其他",
+    "name": "One-shot fifteen minute game creation as an AI benchmark",
+    "tagline": "（未配置 LLM key，待补充介绍）"
+  },
+  "https://rocm.blogs.amd.com/software-tools-optimization/moat-agent-ports/README.html": {
+    "slug": "moat-porting-100-cuda-projects-to-rocm-with-ai-agents",
+    "category": "其他",
+    "name": "Moat: Porting 100 CUDA Projects to ROCm with AI Agents",
+    "tagline": "（未配置 LLM key，待补充介绍）"
+  },
+  "https://github.com/A79-ai/ampup-memory": {
+    "slug": "show-hn-local-agent-memory-that-learns-from-agent-trajectori",
+    "category": "其他",
+    "name": "Show HN: Local agent memory that learns from agent trajectories, in Rust",
+    "tagline": "（未配置 LLM key，待补充介绍）"
   }
 }
