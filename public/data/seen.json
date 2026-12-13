@@ -1258,5 +1258,35 @@
     "category": "其他",
     "name": "Show HN: Local agent memory that learns from agent trajectories, in Rust",
     "tagline": "（未配置 LLM key，待补充介绍）"
+  },
+  "https://veeragoni.github.io/hackernews-powertools/": {
+    "slug": "show-hn-hacker-news-power-tools",
+    "category": "其他",
+    "name": "Show HN: Hacker News Power Tools",
+    "tagline": "（未配置 LLM key，待补充介绍）"
+  },
+  "https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/": {
+    "slug": "ai-agent-cracks-hdmi-s-hdcp-2-x-encryption-with-keys-from-30",
+    "category": "其他",
+    "name": "AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors",
+    "tagline": "（未配置 LLM key，待补充介绍）"
+  },
+  "https://news.ycombinator.com/item?id=50869529": {
+    "slug": "ask-hn-would-knowing-the-interview-process-upfront-change-wh",
+    "category": "其他",
+    "name": "Ask HN: Would knowing the interview process upfront change where you apply?",
+    "tagline": "（未配置 LLM key，待补充介绍）"
+  },
+  "https://news.ycombinator.com/item?id=50874373": {
+    "slug": "ask-hn-how-to-measure-what-a-token-saving-tool-saves",
+    "category": "其他",
+    "name": "Ask HN: How to measure what a token-saving tool saves?",
+    "tagline": "（未配置 LLM key，待补充介绍）"
+  },
+  "https://afonsopaiva.github.io/kanko/": {
+    "slug": "show-hn-local-git-hook-for-active-code-review-help-needed",
+    "category": "其他",
+    "name": "Show HN: Local Git hook for active code review (Help needed)",
+    "tagline": "（未配置 LLM key，待补充介绍）"
   }
 }
