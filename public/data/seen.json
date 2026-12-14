@@ -1288,5 +1288,35 @@
     "category": "其他",
     "name": "Show HN: Local Git hook for active code review (Help needed)",
     "tagline": "（未配置 LLM key，待补充介绍）"
+  },
+  "https://news.ycombinator.com/item?id=50879332": {
+    "slug": "ask-hn-ai-engineers-how-do-you-deal-with-overwhelm",
+    "category": "其他",
+    "name": "Ask HN: AI Engineers, how do you deal with overwhelm?",
+    "tagline": "（未配置 LLM key，待补充介绍）"
+  },
+  "https://news.ycombinator.com/item?id=50890747": {
+    "slug": "ask-hn-how-do-you-deal-with-ai-anxiety",
+    "category": "其他",
+    "name": "Ask HN: How do you deal with AI anxiety?",
+    "tagline": "（未配置 LLM key，待补充介绍）"
+  },
+  "https://news.ycombinator.com/item?id=50878976": {
+    "slug": "ask-hn-what-are-your-predictions-for-2027",
+    "category": "其他",
+    "name": "Ask HN: What are your predictions for 2027?",
+    "tagline": "（未配置 LLM key，待补充介绍）"
+  },
+  "https://news.ycombinator.com/item?id=50886253": {
+    "slug": "rant-hn-how-are-people-okay-supportive-of-obviously-vibe-wri",
+    "category": "其他",
+    "name": "Rant HN: How are people okay/supportive of obviously vibe written slop?",
+    "tagline": "（未配置 LLM key，待补充介绍）"
+  },
+  "https://news.ycombinator.com/item?id=50886027": {
+    "slug": "ask-hn-where-s-rosie-is-she-worth-finding",
+    "category": "其他",
+    "name": "Ask HN: Where's Rosie? Is she worth finding?",
+    "tagline": "（未配置 LLM key，待补充介绍）"
   }
 }
