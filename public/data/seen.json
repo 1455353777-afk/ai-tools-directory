@@ -1318,5 +1318,35 @@
     "category": "其他",
     "name": "Ask HN: Where's Rosie? Is she worth finding?",
     "tagline": "（未配置 LLM key，待补充介绍）"
+  },
+  "https://news.ycombinator.com/item?id=50891739": {
+    "slug": "launch-hn-agentjam-yc-w25-allow-your-agent-to-speak-to-any-a",
+    "category": "其他",
+    "name": "Launch HN: AgentJam (YC W25) – Allow your agent to speak to any agent on the web",
+    "tagline": "（未配置 LLM key，待补充介绍）"
+  },
+  "https://www.theregister.com/ai-and-ml/2026/12/14/meta-is-ripping-books-apart-to-scan-them-in-a-desperate-bid-to-catch-up-with-ai-competitors/5316523": {
+    "slug": "meta-is-ripping-books-apart-to-scan-them-in-bid-to-catch-up-",
+    "category": "其他",
+    "name": "Meta is ripping books apart to scan them in bid to catch up with competitors",
+    "tagline": "（未配置 LLM key，待补充介绍）"
+  },
+  "https://www.dailymail.com/news/article-16370259/Meta-promoted-AI-dead-boys-photo.html": {
+    "slug": "meta-promoted-ai-with-dead-13-year-old-boy-s-photo-six-days-",
+    "category": "其他",
+    "name": "Meta promoted AI with dead 13-year-old-boy's photo six days after apology",
+    "tagline": "（未配置 LLM key，待补充介绍）"
+  },
+  "https://github.com/Tibab222/cvMaker": {
+    "slug": "show-hn-cv-maker-a-local-first-job-search-app-that-works-wit",
+    "category": "其他",
+    "name": "Show HN: CV Maker – a local-first job search app that works with Claude (MCP)",
+    "tagline": "（未配置 LLM key，待补充介绍）"
+  },
+  "https://simonlermen.substack.com/p/ai-agents-enable-mass-profiling": {
+    "slug": "ai-agents-enable-mass-profiling",
+    "category": "其他",
+    "name": "AI Agents Enable Mass Profiling",
+    "tagline": "（未配置 LLM key，待补充介绍）"
   }
 }
