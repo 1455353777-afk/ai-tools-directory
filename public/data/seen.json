@@ -1348,5 +1348,35 @@
     "category": "其他",
     "name": "AI Agents Enable Mass Profiling",
     "tagline": "（未配置 LLM key，待补充介绍）"
+  },
+  "https://news.ycombinator.com/item?id=50910683": {
+    "slug": "ask-hn-is-hacker-news-getting-slower",
+    "category": "其他",
+    "name": "Ask HN: Is Hacker News getting slower?",
+    "tagline": "（未配置 LLM key，待补充介绍）"
+  },
+  "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/": {
+    "slug": "ai-attack-tools-are-making-margin-calls-on-tech-debt",
+    "category": "其他",
+    "name": "AI attack tools are making margin calls on tech debt",
+    "tagline": "（未配置 LLM key，待补充介绍）"
+  },
+  "https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports/": {
+    "slug": "10-years-after-stop-training-radiologists-ai-fails-81-93-of-",
+    "category": "其他",
+    "name": "10 years after \"stop training radiologists\", AI fails 81-93% of full CT reports",
+    "tagline": "（未配置 LLM key，待补充介绍）"
+  },
+  "https://news.ycombinator.com/item?id=50905886": {
+    "slug": "show-hn-dedalus-machines-putting-the-e-back-in-ec2",
+    "category": "其他",
+    "name": "Show HN: Dedalus Machines – Putting the E back in EC2",
+    "tagline": "（未配置 LLM key，待补充介绍）"
+  },
+  "https://news.ycombinator.com/item?id=50914832": {
+    "slug": "ask-hn-is-the-mood-tense",
+    "category": "其他",
+    "name": "Ask HN: Is the mood tense?",
+    "tagline": "（未配置 LLM key，待补充介绍）"
   }
 }
