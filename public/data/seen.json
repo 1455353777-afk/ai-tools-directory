@@ -1378,5 +1378,35 @@
     "category": "其他",
     "name": "Ask HN: Is the mood tense?",
     "tagline": "（未配置 LLM key，待补充介绍）"
+  },
+  "https://news.ycombinator.com/item?id=50927980": {
+    "slug": "tell-hn-canada-just-passed-privacy-destroying-bill-c-22-comp",
+    "category": "其他",
+    "name": "Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving",
+    "tagline": "（未配置 LLM key，待补充介绍）"
+  },
+  "https://www.allstate.com/serviceupdate": {
+    "slug": "allstate-has-been-attacked-almost-continuously-by-ai-tools",
+    "category": "其他",
+    "name": "Allstate has been attacked almost continuously by AI tools",
+    "tagline": "（未配置 LLM key，待补充介绍）"
+  },
+  "https://wisdomtable.ai/": {
+    "slug": "show-hn-i-m-80-and-built-a-wisdom-playground-with-ai",
+    "category": "其他",
+    "name": "Show HN: I'm 80 and built a wisdom playground with AI",
+    "tagline": "（未配置 LLM key，待补充介绍）"
+  },
+  "https://news.ycombinator.com/item?id=50924910": {
+    "slug": "ask-hn-what-happened-to-anthropic-s-c-compiler",
+    "category": "其他",
+    "name": "Ask HN: What happened to Anthropic's C compiler?",
+    "tagline": "（未配置 LLM key，待补充介绍）"
+  },
+  "https://relayhttp.com": {
+    "slug": "show-hn-relay-open-source-postman-bruno-alternative-for-mac-",
+    "category": "其他",
+    "name": "Show HN: Relay – Open-source Postman/Bruno alternative for Mac written in Swift",
+    "tagline": "（未配置 LLM key，待补充介绍）"
   }
 }
