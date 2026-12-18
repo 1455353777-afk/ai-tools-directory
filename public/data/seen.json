@@ -1408,5 +1408,35 @@
     "category": "其他",
     "name": "Show HN: Relay – Open-source Postman/Bruno alternative for Mac written in Swift",
     "tagline": "（未配置 LLM key，待补充介绍）"
+  },
+  "https://whiteboard.build/": {
+    "slug": "show-hn-whiteboard-yc-w26-code-review-for-the-10k-line-pr",
+    "category": "其他",
+    "name": "Show HN: Whiteboard (YC W26) – code review for the 10k-line PR",
+    "tagline": "（未配置 LLM key，待补充介绍）"
+  },
+  "https://www.wsj.com/tech/ai/grok-lawsuit-sports-betting-suicide-aa135c9d": {
+    "slug": "grok-s-gambling-advice-wiped-out-his-savings-then-told-him-h",
+    "category": "其他",
+    "name": "Grok's Gambling Advice Wiped Out His Savings, Then Told Him How to End His Life",
+    "tagline": "（未配置 LLM key，待补充介绍）"
+  },
+  "https://dotplane.ai/app": {
+    "slug": "show-hn-dotplane-sql-editor-with-built-in-data-analysis",
+    "category": "其他",
+    "name": "Show HN: Dotplane, SQL editor with built-in data analysis",
+    "tagline": "（未配置 LLM key，待补充介绍）"
+  },
+  "https://github.com/Muxlio/muxlio": {
+    "slug": "muxlio-durable-orchestration-for-mixing-ai-coding-agents-wit",
+    "category": "其他",
+    "name": "Muxlio: Durable orchestration for mixing AI coding agents with shell commands",
+    "tagline": "（未配置 LLM key，待补充介绍）"
+  },
+  "https://github.com/runtypelabs/rsim": {
+    "slug": "show-hn-rsim-rust-cli-for-simulating-changes-to-agents-quick",
+    "category": "其他",
+    "name": "Show HN: Rsim – Rust CLI for simulating changes to agents quickly (MIT)",
+    "tagline": "（未配置 LLM key，待补充介绍）"
   }
 }
