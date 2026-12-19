@@ -1438,5 +1438,35 @@
     "category": "其他",
     "name": "Show HN: Rsim – Rust CLI for simulating changes to agents quickly (MIT)",
     "tagline": "（未配置 LLM key，待补充介绍）"
+  },
+  "https://apnews.com/article/toys-artificial-intelligence-chatbots-amazon-walmart-136f07eec327f3bedce3e30873ad2bfc": {
+    "slug": "major-us-retailers-pull-ai-chatbot-toys-after-troubling-cons",
+    "category": "其他",
+    "name": "Major US retailers pull AI chatbot toys after troubling consumer tests",
+    "tagline": "（未配置 LLM key，待补充介绍）"
+  },
+  "https://wisetom.com/practice/": {
+    "slug": "show-hn-wisetom-a-personal-tutor-that-helps-you-learn-and-re",
+    "category": "其他",
+    "name": "Show HN: WiseTom, a personal tutor that helps you learn and remember anything",
+    "tagline": "（未配置 LLM key，待补充介绍）"
+  },
+  "https://news.ycombinator.com/item?id=50954111": {
+    "slug": "show-hn-formal-verification-for-typescript",
+    "category": "其他",
+    "name": "Show HN: Formal Verification for TypeScript",
+    "tagline": "（未配置 LLM key，待补充介绍）"
+  },
+  "https://github.com/benkilcoyne10-dev/tactwell": {
+    "slug": "show-hn-tactwell-open-source-home-assistant-that-runs-on-you",
+    "category": "其他",
+    "name": "Show HN: Tactwell – Open-source Home Assistant that runs on your Windows PC",
+    "tagline": "（未配置 LLM key，待补充介绍）"
+  },
+  "https://github.com/openspans/openspans": {
+    "slug": "show-hn-openspans-open-source-router-for-ai-agent-traces-in-",
+    "category": "其他",
+    "name": "Show HN: OpenSpans – Open-source router for AI agent traces, in Rust",
+    "tagline": "（未配置 LLM key，待补充介绍）"
   }
 }
