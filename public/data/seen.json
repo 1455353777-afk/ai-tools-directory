@@ -1468,5 +1468,35 @@
     "category": "其他",
     "name": "Show HN: OpenSpans – Open-source router for AI agent traces, in Rust",
     "tagline": "（未配置 LLM key，待补充介绍）"
+  },
+  "https://news.ycombinator.com/item?id=50968353": {
+    "slug": "tell-hn-opus-5-5-refuses-to-work-on-any-biology-adjacent-cod",
+    "category": "其他",
+    "name": "Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code",
+    "tagline": "（未配置 LLM key，待补充介绍）"
+  },
+  "https://news.ycombinator.com/item?id=50968901": {
+    "slug": "tell-hn-linkedin-is-resorting-to-fraud-to-sell-premium",
+    "category": "其他",
+    "name": "Tell HN: LinkedIn is resorting to fraud to sell premium",
+    "tagline": "（未配置 LLM key，待补充介绍）"
+  },
+  "https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner": {
+    "slug": "google-releases-an-open-source-tool-that-reduces-coding-agen",
+    "category": "其他",
+    "name": "Google releases an open-source tool that reduces coding agent token usage",
+    "tagline": "（未配置 LLM key，待补充介绍）"
+  },
+  "https://www.thetimes.com/business/technology/article/hsbc-blocks-customers-from-linking-ai-tools-to-accounts-shvp989cf": {
+    "slug": "hsbc-blocks-customers-from-linking-ai-tools-to-accounts",
+    "category": "其他",
+    "name": "HSBC blocks customers from linking AI tools to accounts",
+    "tagline": "（未配置 LLM key，待补充介绍）"
+  },
+  "https://www.theatlantic.com/technology/2026/12/last-normal-year-ai-2027/689809/": {
+    "slug": "is-the-ai-takeover-just-six-months-away-apocalyptic-turn-of-",
+    "category": "其他",
+    "name": "Is the AI Takeover Just Six Months Away? Apocalyptic Turn of Events in 2027",
+    "tagline": "（未配置 LLM key，待补充介绍）"
   }
 }
