@@ -1498,5 +1498,35 @@
     "category": "其他",
     "name": "Is the AI Takeover Just Six Months Away? Apocalyptic Turn of Events in 2027",
     "tagline": "（未配置 LLM key，待补充介绍）"
+  },
+  "https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned": {
+    "slug": "ey-study-58-employees-say-checking-the-output-of-ai-agents-t",
+    "category": "其他",
+    "name": "EY study: 58% employees say checking the output of AI agents takes more effort",
+    "tagline": "（未配置 LLM key，待补充介绍）"
+  },
+  "https://www.reuters.com/business/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-2026-12-21/": {
+    "slug": "openai-halts-ai-experiment-after-agents-begin-pursuing-own-g",
+    "category": "其他",
+    "name": "OpenAI halts AI experiment after agents begin pursuing own goals",
+    "tagline": "（未配置 LLM key，待补充介绍）"
+  },
+  "https://www.reuters.com/world/schumer-says-putting-guardrails-ai-will-top-democrats-agenda-new-congress-2026-12-18/": {
+    "slug": "schumer-says-putting-guardrails-on-ai-will-top-democrats-age",
+    "category": "其他",
+    "name": "Schumer says putting guardrails on AI will top Democrats' agenda in new Congress",
+    "tagline": "（未配置 LLM key，待补充介绍）"
+  },
+  "https://www.bloomberg.com/news/articles/2026-12-20/openai-halts-experimental-ai-after-agents-pursue-their-own-goals": {
+    "slug": "openai-halts-experimental-ai-after-agents-pursue-own-goals",
+    "category": "其他",
+    "name": "OpenAI Halts Experimental AI After Agents Pursue Own Goals",
+    "tagline": "（未配置 LLM key，待补充介绍）"
+  },
+  "https://www.tomshardware.com/tech-industry/artificial-intelligence/researchers-develop-energy-efficient-llm-that-cuts-energy-use-96-percent-and-uses-only-2-5-watts-to-produce-100-words-per-second-approach-ditches-matrix-multiplication-for-simpler-arithmetic-without-ai-gpus": {
+    "slug": "researchers-develop-energy-efficient-llm-that-cuts-energy-us",
+    "category": "其他",
+    "name": "Researchers develop energy-efficient LLM that cuts energy use 96%",
+    "tagline": "（未配置 LLM key，待补充介绍）"
   }
 }
