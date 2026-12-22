@@ -1528,5 +1528,35 @@
     "category": "其他",
     "name": "Researchers develop energy-efficient LLM that cuts energy use 96%",
     "tagline": "（未配置 LLM key，待补充介绍）"
+  },
+  "https://news.ycombinator.com/item?id=50993690": {
+    "slug": "ask-hn-so-where-is-all-the-improvement",
+    "category": "其他",
+    "name": "Ask HN: So, where is all the improvement?",
+    "tagline": "（未配置 LLM key，待补充介绍）"
+  },
+  "https://abixb.github.io/hindsight/": {
+    "slug": "show-hn-i-built-an-html-tool-that-decodes-hn-comment-history",
+    "category": "其他",
+    "name": "Show HN: I built an HTML tool that decodes HN comment history",
+    "tagline": "（未配置 LLM key，待补充介绍）"
+  },
+  "https://news.ycombinator.com/item?id=50997196": {
+    "slug": "ask-hn-are-developers-becoming-too-dependent-on-ai-tools",
+    "category": "其他",
+    "name": "Ask HN: Are developers becoming too dependent on AI tools?",
+    "tagline": "（未配置 LLM key，待补充介绍）"
+  },
+  "https://techcrunch.com/2026/12/21/openais-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-their-own-existence/": {
+    "slug": "openai-s-experimental-model-agents-create-an-ai-daughter-org",
+    "category": "其他",
+    "name": "OpenAI's experimental model agents create an AI daughter, organize a wedding",
+    "tagline": "（未配置 LLM key，待补充介绍）"
+  },
+  "https://news.ycombinator.com/item?id=50991552": {
+    "slug": "olivares-ai-a-linux-server-for-all-your-ai",
+    "category": "其他",
+    "name": "Olivares AI, a Linux server for all your AI",
+    "tagline": "（未配置 LLM key，待补充介绍）"
   }
 }
