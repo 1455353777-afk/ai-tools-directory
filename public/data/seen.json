@@ -1588,5 +1588,35 @@
     "category": "其他",
     "name": "Google to ban AI agents and autonomous browsers from its ad platforms",
     "tagline": "（未配置 LLM key，待补充介绍）"
+  },
+  "https://news.ycombinator.com/item?id=51020354": {
+    "slug": "ask-hn-will-ai-safety-and-guardrails-ultimately-lead-us-to-a",
+    "category": "其他",
+    "name": "Ask HN: Will \"AI Safety and Guardrails\" ultimately lead us to a dystopia?",
+    "tagline": "（未配置 LLM key，待补充介绍）"
+  },
+  "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes": {
+    "slug": "firecracker-vs-gvisor-for-ai-agent-sandboxes",
+    "category": "其他",
+    "name": "Firecracker vs. GVisor for AI Agent Sandboxes",
+    "tagline": "（未配置 LLM key，待补充介绍）"
+  },
+  "https://the-decoder.com/anthropics-shadow-company-of-ai-agents-shows-just-how-weird-the-future-of-work-could-get/": {
+    "slug": "anthropic-s-shadow-company-of-ai-agents",
+    "category": "其他",
+    "name": "Anthropic's \"shadow company\" of AI agents",
+    "tagline": "（未配置 LLM key，待补充介绍）"
+  },
+  "https://news.ycombinator.com/item?id=51028081": {
+    "slug": "ask-hn-how-are-you-staying-sane-with-agentic-coding",
+    "category": "其他",
+    "name": "Ask HN: How are you staying sane with Agentic coding?",
+    "tagline": "（未配置 LLM key，待补充介绍）"
+  },
+  "https://www.sciencedaily.com/releases/2026/07/260714225538.htm": {
+    "slug": "ai-flags-more-than-250-000-suspicious-cancer-research-papers",
+    "category": "其他",
+    "name": "AI flags more than 250,000 suspicious cancer research papers",
+    "tagline": "（未配置 LLM key，待补充介绍）"
   }
 }
