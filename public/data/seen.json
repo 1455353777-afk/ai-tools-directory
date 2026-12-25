@@ -1618,5 +1618,35 @@
     "category": "其他",
     "name": "AI flags more than 250,000 suspicious cancer research papers",
     "tagline": "（未配置 LLM key，待补充介绍）"
+  },
+  "https://news.ycombinator.com/item?id=51039208": {
+    "slug": "ask-hn-is-leasing-apple-studio-m5-ultra-256gb-ram-the-best-a",
+    "category": "其他",
+    "name": "Ask HN: Is leasing Apple Studio M5 Ultra 256GB RAM the best AI subscription?",
+    "tagline": "（未配置 LLM key，待补充介绍）"
+  },
+  "https://kestrel.gg/": {
+    "slug": "show-hn-kestrel-gg-race-to-solve-crosswords-or-solve-co-op-w",
+    "category": "其他",
+    "name": "Show HN: Kestrel.gg – Race to solve crosswords or solve co-op with friends",
+    "tagline": "（未配置 LLM key，待补充介绍）"
+  },
+  "https://joshhummel.com/blog/mfvp/": {
+    "slug": "show-hn-building-an-over-ambitious-handheld-virtual-pet-for-",
+    "category": "其他",
+    "name": "Show HN: Building an over-ambitious handheld virtual pet for my toddler",
+    "tagline": "（未配置 LLM key，待补充介绍）"
+  },
+  "https://news.ycombinator.com/item?id=51042375": {
+    "slug": "ask-hn-what-ai-provider-lets-you-do-security-work",
+    "category": "其他",
+    "name": "Ask HN: What AI provider lets you do security work?",
+    "tagline": "（未配置 LLM key，待补充介绍）"
+  },
+  "https://unit42.paloaltonetworks.com/artex-and-ai-powered-red-teaming-tools/": {
+    "slug": "artex-and-ai-powered-red-teaming-tools-what-defenders-need-t",
+    "category": "其他",
+    "name": "Artex and AI-Powered Red Teaming Tools: What Defenders Need to Know",
+    "tagline": "（未配置 LLM key，待补充介绍）"
   }
 }
