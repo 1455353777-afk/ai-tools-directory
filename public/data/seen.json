@@ -1648,5 +1648,35 @@
     "category": "其他",
     "name": "Artex and AI-Powered Red Teaming Tools: What Defenders Need to Know",
     "tagline": "（未配置 LLM key，待补充介绍）"
+  },
+  "https://blog.remote-mcp.com/p/the-grug-brained-ai-developer-an-e3a": {
+    "slug": "the-grug-brained-ai-developer-an-llm-appendix-2025",
+    "category": "其他",
+    "name": "The Grug Brained AI-Developer: An LLM Appendix (2025)",
+    "tagline": "（未配置 LLM key，待补充介绍）"
+  },
+  "https://jairajdevadiga.com/ai-is-an-anti-tool/": {
+    "slug": "ai-is-an-anti-tool",
+    "category": "其他",
+    "name": "AI Is an Anti-Tool",
+    "tagline": "（未配置 LLM key，待补充介绍）"
+  },
+  "https://github.com/cl3m/swift-native": {
+    "slug": "show-hn-swift-native-ios-and-android-apps-in-swift-with-hot-",
+    "category": "其他",
+    "name": "Show HN: Swift Native – iOS and Android apps in Swift with hot reload",
+    "tagline": "（未配置 LLM key，待补充介绍）"
+  },
+  "https://news.ycombinator.com/item?id=51049713": {
+    "slug": "ask-hn-what-s-up-with-all-the-ai-hate",
+    "category": "其他",
+    "name": "Ask HN: What's up with all the AI hate?",
+    "tagline": "（未配置 LLM key，待补充介绍）"
+  },
+  "https://news.ycombinator.com/item?id=51051232": {
+    "slug": "ask-hn-what-would-make-you-participate-in-an-ai-at-home",
+    "category": "其他",
+    "name": "Ask HN: What would make you participate in an AI-at-home?",
+    "tagline": "（未配置 LLM key，待补充介绍）"
   }
 }
