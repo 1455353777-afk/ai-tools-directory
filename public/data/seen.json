@@ -1678,5 +1678,35 @@
     "category": "其他",
     "name": "Ask HN: What would make you participate in an AI-at-home?",
     "tagline": "（未配置 LLM key，待补充介绍）"
+  },
+  "https://epoch.ai/data-insights/laptop-open-models-eci-gap": {
+    "slug": "frontier-ai-arrives-in-laptop-sized-open-models-approximatel",
+    "category": "其他",
+    "name": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
+    "tagline": "（未配置 LLM key，待补充介绍）"
+  },
+  "https://news.ycombinator.com/item?id=51067585": {
+    "slug": "ask-hn-is-your-3d-printer-worth-the-time-and-money",
+    "category": "其他",
+    "name": "Ask HN: Is your 3D printer worth the time and money?",
+    "tagline": "（未配置 LLM key，待补充介绍）"
+  },
+  "https://news.ycombinator.com/item?id=51067587": {
+    "slug": "ask-hn-what-skills-do-you-want-to-develop-or-improve-in-2027",
+    "category": "其他",
+    "name": "Ask HN: What skills do you want to develop or improve in 2027?",
+    "tagline": "（未配置 LLM key，待补充介绍）"
+  },
+  "https://news.ycombinator.com/item?id=51066065": {
+    "slug": "ask-hn-is-ignoring-the-upcoming-ai-job-apocalypse-a-rational",
+    "category": "其他",
+    "name": "Ask HN: Is ignoring the upcoming AI job apocalypse a rational strategy?",
+    "tagline": "（未配置 LLM key，待补充介绍）"
+  },
+  "https://news.ycombinator.com/item?id=51062079": {
+    "slug": "attack-yourself-using-deepseek-api",
+    "category": "其他",
+    "name": "Attack yourself using DeepSeek API",
+    "tagline": "（未配置 LLM key，待补充介绍）"
   }
 }
