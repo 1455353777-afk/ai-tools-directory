@@ -1708,5 +1708,35 @@
     "category": "其他",
     "name": "Attack yourself using DeepSeek API",
     "tagline": "（未配置 LLM key，待补充介绍）"
+  },
+  "https://www.apollo.com/wealth/insights-news/insights/daily-spark/us-ai-compute-to-more-than-quintuple-by-2028": {
+    "slug": "us-ai-compute-to-more-than-quintuple-by-2028",
+    "category": "其他",
+    "name": "US AI Compute to More Than Quintuple by 2028",
+    "tagline": "（未配置 LLM key，待补充介绍）"
+  },
+  "https://news.ycombinator.com/item?id=51076993": {
+    "slug": "ask-hn-what-s-with-the-ai-psychosis-psyop-on-this-forum-thes",
+    "category": "其他",
+    "name": "Ask HN: What's with the AI psychosis psyop on this forum these days?",
+    "tagline": "（未配置 LLM key，待补充介绍）"
+  },
+  "https://chord.xerus.ai": {
+    "slug": "show-hn-multiplayer-ade-for-teams-alignment",
+    "category": "其他",
+    "name": "Show HN: Multiplayer ADE for Teams Alignment",
+    "tagline": "（未配置 LLM key，待补充介绍）"
+  },
+  "https://news.ycombinator.com/item?id=51072284": {
+    "slug": "ask-hn-do-you-have-a-favorite-ai-model-for-programming-why",
+    "category": "其他",
+    "name": "Ask HN: Do you have a favorite AI model for programming? Why?",
+    "tagline": "（未配置 LLM key，待补充介绍）"
+  },
+  "https://news.ycombinator.com/item?id=51082303": {
+    "slug": "ask-hn-what-does-ai-2-0-look-like",
+    "category": "其他",
+    "name": "Ask HN: What does AI 2.0 look like?",
+    "tagline": "（未配置 LLM key，待补充介绍）"
   }
 }
