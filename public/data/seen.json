@@ -1738,5 +1738,35 @@
     "category": "其他",
     "name": "Ask HN: What does AI 2.0 look like?",
     "tagline": "（未配置 LLM key，待补充介绍）"
+  },
+  "https://news.ycombinator.com/item?id=51092820": {
+    "slug": "tell-hn-i-am-still-not-convinced",
+    "category": "其他",
+    "name": "Tell HN: I am still not convinced",
+    "tagline": "（未配置 LLM key，待补充介绍）"
+  },
+  "https://news.ycombinator.com/item?id=51088098": {
+    "slug": "ask-hn-what-s-your-optimistic-take-on-software-engineering-g",
+    "category": "其他",
+    "name": "Ask HN: What's your optimistic take on software engineering going forward?",
+    "tagline": "（未配置 LLM key，待补充介绍）"
+  },
+  "https://news.ycombinator.com/item?id=51089986": {
+    "slug": "doomerism-is-more-exhausting-than-ai",
+    "category": "其他",
+    "name": "Doomerism is more exhausting than AI",
+    "tagline": "（未配置 LLM key，待补充介绍）"
+  },
+  "https://github.com/1clawAI/redclaw": {
+    "slug": "redclaw-an-open-source-red-team-for-ai-agents",
+    "category": "其他",
+    "name": "RedClaw, an open-source red team for AI agents",
+    "tagline": "（未配置 LLM key，待补充介绍）"
+  },
+  "https://omalled.com/projects/apps/uncraq/": {
+    "slug": "show-hn-uncraq-put-humpty-dumpty-back-together-with-ai-in-th",
+    "category": "其他",
+    "name": "Show HN: Uncraq: Put Humpty Dumpty back together with AI in the browser",
+    "tagline": "（未配置 LLM key，待补充介绍）"
   }
 }
