@@ -1768,5 +1768,35 @@
     "category": "其他",
     "name": "Show HN: Uncraq: Put Humpty Dumpty back together with AI in the browser",
     "tagline": "（未配置 LLM key，待补充介绍）"
+  },
+  "https://news.ycombinator.com/item?id=51103021": {
+    "slug": "ask-hn-why-build-a-software-factory",
+    "category": "其他",
+    "name": "Ask HN: Why Build a Software Factory?",
+    "tagline": "（未配置 LLM key，待补充介绍）"
+  },
+  "https://news.ycombinator.com/item?id=51104172": {
+    "slug": "ask-hn-with-cheap-cracked-llms-will-jailbreaking-freemium-se",
+    "category": "其他",
+    "name": "Ask HN: With cheap cracked LLMs – will jailbreaking \"freemium\" services bloom?",
+    "tagline": "（未配置 LLM key，待补充介绍）"
+  },
+  "https://imasters.com/inteligencia-artificial/the-magician-who-fools-robots-how-i-turned-my-website-into-an-ai-trap": {
+    "slug": "i-put-a-2048-game-in-front-of-fake-admin-routes-bots-play-it",
+    "category": "其他",
+    "name": "I put a 2048 game in front of fake admin routes; bots play it",
+    "tagline": "（未配置 LLM key，待补充介绍）"
+  },
+  "https://news.ycombinator.com/item?id=51095705": {
+    "slug": "tell-hn-i-am-energised",
+    "category": "其他",
+    "name": "Tell HN: I Am Energised",
+    "tagline": "（未配置 LLM key，待补充介绍）"
+  },
+  "https://news.ycombinator.com/item?id=51114519": {
+    "slug": "ask-hn-how-do-you-stop-wanting-to-learn-everything",
+    "category": "其他",
+    "name": "Ask HN: How do you stop wanting to learn everything?",
+    "tagline": "（未配置 LLM key，待补充介绍）"
   }
 }
