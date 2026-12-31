@@ -1798,5 +1798,35 @@
     "category": "其他",
     "name": "Ask HN: How do you stop wanting to learn everything?",
     "tagline": "（未配置 LLM key，待补充介绍）"
+  },
+  "https://imgur.com/a/3YQon9a": {
+    "slug": "claude-5-6-now-bans-genealogical-research",
+    "category": "其他",
+    "name": "Claude 5.6 now bans genealogical research?",
+    "tagline": "（未配置 LLM key，待补充介绍）"
+  },
+  "https://strict.ai/blog/peer-to-peer-mac-screen-sharing": {
+    "slug": "show-hn-strict-peer-to-peer-mac-screen-sharing-powered-by-ta",
+    "category": "其他",
+    "name": "Show HN: Strict – Peer-to-peer Mac screen sharing powered by Tailscale",
+    "tagline": "（未配置 LLM key，待补充介绍）"
+  },
+  "https://www.bbc.com/news/articles/c6877pgrel7jo": {
+    "slug": "meta-ai-boss-apologises-for-using-slur-and-calling-humans-st",
+    "category": "其他",
+    "name": "Meta AI boss apologises for using slur and calling humans 'stupid'",
+    "tagline": "（未配置 LLM key，待补充介绍）"
+  },
+  "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html": {
+    "slug": "elon-musk-copied-anthropic-s-a-i-and-got-caught",
+    "category": "其他",
+    "name": "Elon Musk Copied Anthropic's A.I. and Got Caught",
+    "tagline": "（未配置 LLM key，待补充介绍）"
+  },
+  "https://news.ycombinator.com/item?id=51123267": {
+    "slug": "ai-is-going-to-kill-us-all",
+    "category": "其他",
+    "name": "AI is going to kill us all",
+    "tagline": "（未配置 LLM key，待补充介绍）"
   }
 }
