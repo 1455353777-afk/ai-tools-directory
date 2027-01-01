@@ -1828,5 +1828,35 @@
     "category": "其他",
     "name": "AI is going to kill us all",
     "tagline": "（未配置 LLM key，待补充介绍）"
+  },
+  "https://reclaimthenet.org/california-outlaws-ai-tools-without-image-tagging": {
+    "slug": "california-outlaws-free-ai-tools-that-won-t-tag-your-picture",
+    "category": "其他",
+    "name": "California outlaws free AI tools that won't tag your pictures",
+    "tagline": "（未配置 LLM key，待补充介绍）"
+  },
+  "https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions": {
+    "slug": "honest-errors-or-fraud-ai-audits-of-scientific-papers-raise-",
+    "category": "其他",
+    "name": "Honest errors or fraud? AI audits of scientific papers raise host of questions",
+    "tagline": "（未配置 LLM key，待补充介绍）"
+  },
+  "https://news.ycombinator.com/item?id=51140488": {
+    "slug": "ask-hn-what-explains-anthropic-s-recent-string-of-unpopular-",
+    "category": "其他",
+    "name": "Ask HN: What explains Anthropic's recent string of unpopular decisions?",
+    "tagline": "（未配置 LLM key，待补充介绍）"
+  },
+  "https://news.ycombinator.com/item?id=51130664": {
+    "slug": "2027-inflation-comes-early-gemini-flash-api-prices-double-ja",
+    "category": "其他",
+    "name": "2027 inflation comes early: Gemini Flash API prices double Jan 1",
+    "tagline": "（未配置 LLM key，待补充介绍）"
+  },
+  "https://henrygetz.github.io/PhotoBomb3D/": {
+    "slug": "show-hn-photobomb3d-print-any-image-and-fold-it-into-a-3d-cu",
+    "category": "其他",
+    "name": "Show HN: PhotoBomb3D – Print any image and fold it into a 3D cube",
+    "tagline": "（未配置 LLM key，待补充介绍）"
   }
 }
