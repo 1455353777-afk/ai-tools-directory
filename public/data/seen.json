@@ -1858,5 +1858,35 @@
     "category": "其他",
     "name": "Show HN: PhotoBomb3D – Print any image and fold it into a 3D cube",
     "tagline": "（未配置 LLM key，待补充介绍）"
+  },
+  "https://news.ycombinator.com/item?id=51147014": {
+    "slug": "ask-hn-what-tools-are-you-using-to-avoid-ai-lock-in",
+    "category": "其他",
+    "name": "Ask HN: What tools are you using to avoid AI lock in?",
+    "tagline": "（未配置 LLM key，待补充介绍）"
+  },
+  "https://ooopsie.dev/": {
+    "slug": "show-hn-ooopsie-out-of-order-pipeline-simulator-and-interact",
+    "category": "其他",
+    "name": "Show HN: OoOpsie – Out-of-order pipeline simulator and interactive explorer",
+    "tagline": "（未配置 LLM key，待补充介绍）"
+  },
+  "https://simonwillison.net/2027/Jan/1/2026-in-llms/": {
+    "slug": "2026-in-llms-the-year-of-tools-in-a-loop",
+    "category": "其他",
+    "name": "2026 in LLMs: The year of tools in a loop",
+    "tagline": "（未配置 LLM key，待补充介绍）"
+  },
+  "https://news.ycombinator.com/item?id=51153304": {
+    "slug": "claude-fraud-modules-use-prompt-injection-to-deter-agents-fr",
+    "category": "其他",
+    "name": "Claude fraud modules use prompt injection to deter agents from doing writeups",
+    "tagline": "（未配置 LLM key，待补充介绍）"
+  },
+  "https://news.ycombinator.com/item?id=51154938": {
+    "slug": "ai-has-dehumanized-me",
+    "category": "其他",
+    "name": "AI Has Dehumanized Me",
+    "tagline": "（未配置 LLM key，待补充介绍）"
   }
 }
